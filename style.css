@@ -1,0 +1,84 @@
+body {
+    background-color: #f0f0f0; /* gri deschis */
+    font-family: Arial, sans-serif; /* fontul cerut */
+    margin: 0px;
+    padding: 0px;
+}
+
+/* Headerul albastru de sus */
+header {
+    background-color: #003366; /* albastru inchis */
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header a {
+    color: #ffcc00; /* galben pentru link */
+    text-decoration: none;
+}
+
+/* Containerul principal */
+.continut-pagina {
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: white;
+    padding: 15px;
+    border: 1px solid #ccc;
+}
+
+.titlu-sectiune {
+    color: #cc0000; /* rosu inchis */
+    font-family: 'Verdana', sans-serif;
+    border-bottom: 2px solid black;
+}
+
+.poza-stil {
+    border-radius: 15px; /* colturi rotunde */
+    opacity: 0.8; /* sa fie putin transparenta */
+    border: 1px solid gray;
+    padding: 5px;
+}
+
+/* Cand pun mouse-ul pe poza se vede clar */
+.poza-stil:hover {
+    opacity: 1.0;
+}
+
+.poza-mica {
+    width: 30%; /* sa incapa toate 3 pe rand */
+    height: auto;
+}
+
+/* Stiluri pentru tabel (Cerinta 4: margini si dimensiuni) */
+.tabel-stil {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.tabel-stil th {
+    background-color: #4CAF50; /* verde */
+    color: white;
+    padding: 10px;
+}
+
+.tabel-stil td {
+    padding: 8px;
+    text-align: left;
+    background-color: #f9f9f9;
+}
+
+.centrare {
+    text-align: center;
+}
+
+/* Pentru sectiunea care declanseaza slideshow-ul */
+#zona-monitorizare {
+    background-color: #e6e6e6;
+    padding: 10px;
+    border: 1px dashed black;
+    cursor: pointer; /* sa se vada manuta */
+}
